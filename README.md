@@ -1,4 +1,4 @@
-# Part 4: Tableau Executive Dashboard
+# Tableau Executive Dashboard
 
 ## Business Problem Summary
 Retail leadership needs visibility into what is driving revenue and where the business is losing money. This dashboard focuses on sales trends, regional gaps, category-level profitability, shipping delays, discount misuse, and return behavior — giving decision-makers a single view to act on.
